@@ -31,7 +31,7 @@ class CreateConnectedOrganizationMemberRequest(BaseModel):
     connected_organization_id: StrictStr = Field(description="The ID of the connected organization.")
     external_name: Optional[StrictStr] = Field(default=None, description="The name associated with the user in your systems.", json_schema_extra={"examples": ["Jane Doe"]})
     external_email: Optional[StrictStr] = Field(default=None, description="The email associated with the user in your systems.", json_schema_extra={"examples": ["jane@doe.com"]})
-    role: Optional[StrictStr] = Field(default=None, description="The role ID to assign to the member within the organization. Only applicable when the connected organization is already linked to an existing Tremendous organization. ", json_schema_extra={"examples": ["ADMIN"]})
+    role: Optional[StrictStr] = Field(default=None, description="Role ID to assign within the organization. Required when the connected organization is already linked to a Tremendous organization, and the customer's authorization must include the `team_management` scope. Omit this field when the connected organization is not linked yet. ", json_schema_extra={"examples": ["ADMIN"]})
     __properties: ClassVar[List[str]] = ["connected_organization_id", "external_name", "external_email", "role"]
 
     model_config = ConfigDict(
