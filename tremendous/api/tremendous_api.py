@@ -1518,7 +1518,7 @@ class TremendousApi:
     ) -> CreateConnectedOrganizationMember200Response:
         """Create connected organization member
 
-        Create a connected organization member. 
+        Create a connected organization member.  When the connected organization is already linked to a Tremendous organization, `role` is required and the customer's authorization must include the `team_management` scope. 
 
         :param create_connected_organization_member_request: Connected organization member to create (required)
         :type create_connected_organization_member_request: CreateConnectedOrganizationMemberRequest
@@ -1589,7 +1589,7 @@ class TremendousApi:
     ) -> ApiResponse[CreateConnectedOrganizationMember200Response]:
         """Create connected organization member
 
-        Create a connected organization member. 
+        Create a connected organization member.  When the connected organization is already linked to a Tremendous organization, `role` is required and the customer's authorization must include the `team_management` scope. 
 
         :param create_connected_organization_member_request: Connected organization member to create (required)
         :type create_connected_organization_member_request: CreateConnectedOrganizationMemberRequest
@@ -1660,7 +1660,7 @@ class TremendousApi:
     ) -> RESTResponseType:
         """Create connected organization member
 
-        Create a connected organization member. 
+        Create a connected organization member.  When the connected organization is already linked to a Tremendous organization, `role` is required and the customer's authorization must include the `team_management` scope. 
 
         :param create_connected_organization_member_request: Connected organization member to create (required)
         :type create_connected_organization_member_request: CreateConnectedOrganizationMemberRequest
