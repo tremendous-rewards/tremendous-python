@@ -1,5 +1,19 @@
 # Changelog
 
+## [8.2.0](https://github.com/tremendous-rewards/tremendous-python/compare/tremendous-python-v8.1.0...tremendous-python-v8.2.0) (2026-12-16)
+
+
+### Features
+
+* add `failed_at`, `failed_reason` to Topup ([f013871](https://github.com/tremendous-rewards/tremendous-python/commit/f013871346e4ede44dfcb7d8036c6a9290ced6d5))
+* add `failed` status to Topup ([f013871](https://github.com/tremendous-rewards/tremendous-python/commit/f013871346e4ede44dfcb7d8036c6a9290ced6d5))
+
+
+### Documentation
+
+* clarify `role` field requirements for connected org members ([5e41320](https://github.com/tremendous-rewards/tremendous-python/commit/5e41320c8ae94d004c2c2db65ec2632da73634c6))
+* update `role` field description for connected org members ([e720ebd](https://github.com/tremendous-rewards/tremendous-python/commit/e720ebd5a25821a52717b8565ede48e3912d48d1))
+
 ## [8.1.0](https://github.com/tremendous-rewards/tremendous-python/compare/tremendous-python-v8.0.1...tremendous-python-v8.1.0) (2026-11-25)
 
 
