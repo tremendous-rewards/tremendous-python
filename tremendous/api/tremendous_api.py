@@ -6951,8 +6951,8 @@ class TremendousApi:
             '200': "GenerateRewardLink200Response",
             '403': "ListRewards401Response",
             '404': "ListRewards401Response",
-            '401': "ListRewards401Response",
             '429': "ListRewards401Response",
+            '401': "ListRewards401Response",
             '500': "ListRewards401Response",
         }
         response_data = self.api_client.call_api(
@@ -7023,8 +7023,8 @@ class TremendousApi:
             '200': "GenerateRewardLink200Response",
             '403': "ListRewards401Response",
             '404': "ListRewards401Response",
-            '401': "ListRewards401Response",
             '429': "ListRewards401Response",
+            '401': "ListRewards401Response",
             '500': "ListRewards401Response",
         }
         response_data = self.api_client.call_api(
@@ -7095,8 +7095,8 @@ class TremendousApi:
             '200': "GenerateRewardLink200Response",
             '403': "ListRewards401Response",
             '404': "ListRewards401Response",
-            '401': "ListRewards401Response",
             '429': "ListRewards401Response",
+            '401': "ListRewards401Response",
             '500': "ListRewards401Response",
         }
         response_data = self.api_client.call_api(
