@@ -3299,6 +3299,7 @@ class TremendousApi:
             '200': "CreateOrganization200Response",
             '400': "ListRewards401Response",
             '401': "ListRewards401Response",
+            '422': "ListRewards401Response",
             '429': "ListRewards401Response",
             '500': "ListRewards401Response",
         }
@@ -3370,6 +3371,7 @@ class TremendousApi:
             '200': "CreateOrganization200Response",
             '400': "ListRewards401Response",
             '401': "ListRewards401Response",
+            '422': "ListRewards401Response",
             '429': "ListRewards401Response",
             '500': "ListRewards401Response",
         }
@@ -3441,6 +3443,7 @@ class TremendousApi:
             '200': "CreateOrganization200Response",
             '400': "ListRewards401Response",
             '401': "ListRewards401Response",
+            '422': "ListRewards401Response",
             '429': "ListRewards401Response",
             '500': "ListRewards401Response",
         }
@@ -6913,7 +6916,7 @@ class TremendousApi:
     ) -> GenerateRewardLink200Response:
         """Generate a reward URL
 
-        Generate a redemption link for the reward identified by the `id` in the URL 
+        Generate a redemption link for the reward identified by the `id` in the URL.  Each organization can generate up to 10 links per day. Further requests fail with a `429` error until the limit resets at 00:00 UTC. [Learn more](https://developers.tremendous.com/docs/rate-limiting#daily-limit-on-generating-reward-links) 
 
         :param id: ID of the reward (required)
         :type id: str
@@ -6951,8 +6954,8 @@ class TremendousApi:
             '200': "GenerateRewardLink200Response",
             '403': "ListRewards401Response",
             '404': "ListRewards401Response",
-            '401': "ListRewards401Response",
             '429': "ListRewards401Response",
+            '401': "ListRewards401Response",
             '500': "ListRewards401Response",
         }
         response_data = self.api_client.call_api(
@@ -6985,7 +6988,7 @@ class TremendousApi:
     ) -> ApiResponse[GenerateRewardLink200Response]:
         """Generate a reward URL
 
-        Generate a redemption link for the reward identified by the `id` in the URL 
+        Generate a redemption link for the reward identified by the `id` in the URL.  Each organization can generate up to 10 links per day. Further requests fail with a `429` error until the limit resets at 00:00 UTC. [Learn more](https://developers.tremendous.com/docs/rate-limiting#daily-limit-on-generating-reward-links) 
 
         :param id: ID of the reward (required)
         :type id: str
@@ -7023,8 +7026,8 @@ class TremendousApi:
             '200': "GenerateRewardLink200Response",
             '403': "ListRewards401Response",
             '404': "ListRewards401Response",
-            '401': "ListRewards401Response",
             '429': "ListRewards401Response",
+            '401': "ListRewards401Response",
             '500': "ListRewards401Response",
         }
         response_data = self.api_client.call_api(
@@ -7057,7 +7060,7 @@ class TremendousApi:
     ) -> RESTResponseType:
         """Generate a reward URL
 
-        Generate a redemption link for the reward identified by the `id` in the URL 
+        Generate a redemption link for the reward identified by the `id` in the URL.  Each organization can generate up to 10 links per day. Further requests fail with a `429` error until the limit resets at 00:00 UTC. [Learn more](https://developers.tremendous.com/docs/rate-limiting#daily-limit-on-generating-reward-links) 
 
         :param id: ID of the reward (required)
         :type id: str
@@ -7095,8 +7098,8 @@ class TremendousApi:
             '200': "GenerateRewardLink200Response",
             '403': "ListRewards401Response",
             '404': "ListRewards401Response",
-            '401': "ListRewards401Response",
             '429': "ListRewards401Response",
+            '401': "ListRewards401Response",
             '500': "ListRewards401Response",
         }
         response_data = self.api_client.call_api(
